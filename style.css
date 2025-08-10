@@ -1,0 +1,109 @@
+html {
+  font-family: "Inter", sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+h1 {
+    font-size: 60px;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 500;
+}
+
+input {
+    width: 488px;
+    height: 52px;
+    border: 0;
+    border-radius: 10px;
+    background-color: #ffffff;
+    margin-top: 48px;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+button {
+    background-color: #c07112;
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 700;
+    border: 0px;
+    border-radius: 10px;
+    width: 286px;
+    height: 74px;
+    margin: 96px 0;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 15px 20px #573e1d;
+    transition-duration: 0,3s;
+}
+
+#menu-superior {
+    background-color: #303030;
+    padding: 100px;
+    color: #ffffff;
+}
+
+#cabecalho > h1 {
+    margin-bottom: 0;
+}
+
+#grid-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 54px 0;
+    background-color: #f9f9f9;
+}
+
+#article {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+}
+
+#article-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+#article-container > p {
+    font-size: 24px;
+    font-weight: 300;
+}
+
+#footer {
+    text-align: center;
+    background-color: #303030;
+}
+
+#footer-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    padding-top: 78px;
+    margin-bottom: 0px;
+}
+
+.numero {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.descricao {
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 0;
+}
